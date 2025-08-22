@@ -1,0 +1,12 @@
+Exercício
+EntityManager e o Contexto de Persistência, Recuperação de entidades do banco de dados relacional com JPA (find, Query e NamedQuery)
+
+1. Observe o gerenciamento de transações apresentado no método incluir da classe AtividadeJpa e implemente o método excluir, conforme instruções:
+1.1. Em um bloco try inicie a transação (begin), faça a exclusão da atividade por meio do método remove do gerenciador de entidades e confirme (commit) a transação
+1.2. Caso ocorra alguma exceção, ou seja, no bloco catch, desfaça (rollback) a transação e lance uma DaoException para reportar o problema, como pode ser observado no método incluir.
+
+2. Observe como foi feita a implementação do método getTodas da classe AtividadeJpa e complemente o método getPorTipo, conforme instruções:
+2.1. Crie uma TypedQuery<AtividadeComplementar>, por meio do método createNamedQuery do gerenciador de entidades, usando a query nomeada como "AtividadeComplementar.getPorTipo" definida no mapeamento da classe AtividadeComplementar
+2.2. Faça a parametrização (setParameter) da query para configurar o parametro "tipo" com o tipo recebido como parâmetro
+2.3. Faça o tratameto de exceções para lançar uma DaoException como feito no método getTodas.
+

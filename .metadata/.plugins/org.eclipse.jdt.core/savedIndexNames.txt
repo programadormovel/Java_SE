@@ -1,0 +1,4 @@
+INDEX VERSION 1.131+C:\DOMTEC\UNIP\2025\ALPOO\Java SE\.metadata\.plugins\org.eclipse.jdt.core
+2069738036.index
+913741746.index
+858597585.index

@@ -1,0 +1,23 @@
+Exercício
+Swing: Criação de componentes de tela (Menus e Tabelas)
+
+1. Para que as atividades sejam exibidas na JTable de forma personalizada é necessário que seja implementada a interface TableModel, para tanto, no nosso exercício, a classe AtividadeTableModel "implements TableModel:
+1.1. Observe como a classe AtividadeTableModel implementa a os métodos getRowCount() e getColumnCount() retornando o número de linhas e colunas que devem ser desenhados na JTable.
+1.2. Complemente os métodos getColumnName(int coluna), para configurar os nomes das colunas, getColumnClass(int coluna) para configurar a exibição da informação da coluna de acordo com o tipo de dado e getValueAt(int linha, int coluna) para configurar o valor de cada célula.
+1.3. Como a JTable não é editável (ver isCellEditable()), observe a implementação vazia dos seguintes métodos: setValueAt(Object o, int linha, int coluna), addTableModelListener(TableModelListener tableModelListener) e removeTableModelListener(TableModelListener tableModelListener).
+
+2. No método montaPainelTabela() da classe PainelBuscaAtividades:
+2.1. Inicialize o model com um objeto do tipo AtividadeTableModel
+2.2. Observe a configuração do model da JTabel no seu construtor
+2.3 Observe a configuração do tipo de seleção da tabela em por meio do método setSelectionMode() de JTable.
+2.4 Observe a utilização do JScrollPane
+	
+3. Na classe TelaControleAtividades, no método montaMenu(), crei o menu da tela com os seguintes componentes:
+3.1. Crie a barra de menu (JMenuBar)
+3.2. Observe a criação do menu de Cadastro 
+3.3. Crie o menu (JMenu) de Ajuda
+3.4. Observe a criação do item de menu Novo
+3.5. Crie o iten de menu (JMenuItem) Sobre
+3.6. Adicione o item Sobre no menu Ajuda
+3.7. Adicione os menus de Cadastro e Ajuda na barra de menu
+

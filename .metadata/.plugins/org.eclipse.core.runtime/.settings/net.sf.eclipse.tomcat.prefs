@@ -1,0 +1,5 @@
+contextsDir=C\:\\Java\\apache-tomcat-6.0.13\\conf\\Catalina\\localhost
+eclipse.preferences.version=1
+tomcatConfigFile=C\:\\Java\\apache-tomcat-6.0.13\\conf\\server.xml
+tomcatDir=C\:\\Java\\apache-tomcat-6.0.13
+tomcatVersion=tomcatV6

@@ -1,0 +1,22 @@
+Exercício
+EntityManager, Mapeamento (ORM) de entidades com anotações e persistência de entidades com JPA
+
+1. Adicione as bibliotecas necessárias para utilização do Provedor de Persistência
+1.1. O driver do banco de dados MySQL
+1.2. A api do JPA javax.persisitence
+1.3. A implementação do Provedor de Persistência e suas dependências
+
+2. Observe o arquivo persistence.xml (pasta META-INF), que contém as configuração de acesso ao banco de dados
+2.1. Na classe JpaUtil, faça a inicialização do EntityManager no método getEntityManager, lembre que primeiro você deve obter o EntityManagerFactory* a partir do método estático createEntityManagerFactory da classe Persistence.
+3.2. Depois faça o uso do EntityManagerFactory para criar o entityManager (método createEntityManager).
+*Dica o nome da unidade de persistência foi definido no arquivo persistence.xml 
+
+3. Complemente o mapeamento da classe AtividadeComplementar
+3.1. Para que os objetos da classe sejam persistidos é necessário que a classe implemente a interface java.io.Serializable
+3.2. Use a anotação Entity para identificar que a classe AtividadeComplementar
+3.3. Use a anotação Table para mapear o nome da tabela do banco de dados ("TB_ATIVIDADES")
+3.4. Use a anotação Id para identificar o atributo que guarda a chave primária da atividade
+3.5. Faça o mapeamento do atributo dataRealizacao, para tanto você deve configurar o nome da coluna** e o TemporalType como DATE
+3.6. Faça o mapeamento atributo situacao, e não esqueça de configurar para salvar a STRING e não o ORDINAL da enumeração*** 
+** Veja o exemplo em entros atributos (Column)
+*** Veja o exemplo do mapeamento do atributo tipo

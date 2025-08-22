@@ -1,0 +1,11 @@
+Exercício
+JDBC (ResultSet)
+
+1. Observe como foi feita a implementação do método getTodas da classe AtividadeJdbc, complemente o método getPorTipo conforme instruções
+1.1. Recupere o statement (PreparedStatement) da conexao (substituir o null)
+1.2. Faça a parametrização do statement (observe o ? do comando SQL e o método setString do statement)
+1.3. Por meio do statement, execute a query e recupere o ResultSet (substituir o null)
+1.4. Por meio do rs (ResultSet), recupe os valores dos campos para criar* a atividade e adicionar* na lista
+* Essa parte já está pronta no exercício                
+AtividadeComplementar atividade = new AtividadeComplementar(id, titulo, tipo, dataRealizacao, qtde, situacao);
+listaAtividades.add(atividade);

@@ -1,0 +1,17 @@
+Exercício
+Swing: Criação de componentes de tela (JFrame, JPanel e principais componentes)
+
+1. Transforme a classe PainelCadastroAtividade em um Singleton. Para tanto:
+1.1. Altere o construtor para privado
+1.2. Crie um atributo estático do mesmo tipo da classe e com o nome instance
+1.3. Crie um método get para este atributo, com criação tardia (verificar se é null, como no exemplo da classe TelaControleAtividades)
+
+2 A alteração do construtor para privado, vai gerar um erro na classe TelaControleAtividades, para corrigir:
+2.1 Substitua a criação direta com new PainelCadastroAtividade() pela chamada ao getInstance()
+
+3. Na classe PainelCadastroAtividade, método montaPainelCadastro, configure o layout do painelCadastro para GridLayout com 6 linhas e 2 colunas
+
+4. Na classe PainelCadastroAtividade, método montaPainelCadastro, complemente a criação dos componentes, conforme segue:
+4.1. Substitua o null pela chamada ao construtor adequado para os seguintes componentes: lblId, txtId, lblTitulo, txtTitulo, lblTipo e cboTipo 
+(Passando o array tipos no construtor da JComboBox);
+4.2. Adicione os componentes criados no item anterior no painelCadastro na ordem compatível com o layout da tela (imagem na pasta do exercício)

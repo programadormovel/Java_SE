@@ -1,0 +1,8 @@
+Exercício
+Swing: Tratamento de eventos
+
+1. Na classe PainelCadastroAtividade, implemente o listener de ação (ActionListener) no botao cancelar (btnCancelar), utilizando uma classe anônima*, de modo a chamar o metodo setAtividade, passando a atividade atual desfazendo assim as alteracões realizadas no painel de cadastro
+1.1. *Observe a estratégia de classe anônima utilizada para implementação do botão salvar (btnSalvar)
+
+2. Na classe PainelBuscaAtividades observe o método atualizaTabela, e complemente o bloco catch exibindo uma mensagem* dizendo que não foi possível realizar a busca de informações
+2.1. * Veja um exemplo de utilização do JOptionPane no método executar da classe interna SalvarAtividade.

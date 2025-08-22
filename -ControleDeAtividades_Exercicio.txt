@@ -1,0 +1,15 @@
+Exercício
+Swing: Janelas (JFrame, JPanel) e Gerenciadores de layout
+
+1. Execute a classe TelaAwt e observe:
+1.1. O (não) funcionamento do botão fechar
+1.2. Que apesar dos dois botões terem sido incluídos na tela, apenas um aparece
+1.3. Observe a diferença na adição do botao1 e do botao2
+1.3 Altere a adicão do botao 2, passando o parâmetro referente a posição BorderLayout.SOUTH e observe a diferença ao executar
+1.4 Altere o parâmetro referente a posição* dos botões e observe os efeitos após a alteração
+*Constantes de BorderLayout referentes a posição:
+BorderLayout.CENTER
+BorderLayout.NORTH
+BorderLayout.SOUTH
+BorderLayout.EAST
+BorderLayout.WEST

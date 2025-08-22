@@ -1,0 +1,16 @@
+Exercício
+JDBC (DriverManager, Connection, PreparedStatement)
+
+1. Para se conectar com o BD é necessário adicionar o Driver do BD no classpath (mysql-connector-java-8.1.0.jar)
+1.1 A classe GerenciadorConexao tem erros de compilação, realize as seguintes implementações para corrigir o problema
+1.2. No método getConnection, da classe GerenciadorConexao, inicialize a variável connection que está dentro do bloco try, utilizando as constantes com a url de conexao, usuário e senha do banco de dados
+1.3. Faça o tratamento de exceção (bloco catch) de modo a lançar* uma DadosException se ocorrer algum erro de BD (SQLException)
+* Observe o bloco catch do método fechar da mesma classe
+
+2. Observe como foi feita a implementação do método incluir da classe AtividadeJdbc, e implemente o método excluir conforme instruções
+2.1. Recupere a Connection por meio do GerenciadorConexao (substituir o null)
+2.2. Recupere o PreparedStatement por meio do método prepareStatement de Connection 
+2.3. Faça a parametrização do statement (observe o ? do comando SQL e o método setInt do statement)
+2.4. Execute o comando (PreparedStatement) por meio do método executeUpdate
+2.5. Faça o tratamento de exceção (bloco catch) de modo a lançar uma DadosException se ocorrer algum erro de BD (SQLException)
+2.6. Feche a conexão com o banco de dados no bloco finally
